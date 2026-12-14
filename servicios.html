@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Servicios y Cotizador | Barbería Pro Max en 4K</title>
+ <link rel="stylesheet" href="css/estilo.css">
+ <script src="js/script.js" defer></script>
+</head>
+<body>
+ <header>
+   <h1>Barbería Pro Max en 4K</h1>
+   <p>Selecciona los servicios que deseas para calcular tu paquete</p>
+ </header>
+
+
+ <nav class="menu">
+   <a href="index.html">Inicio</a>
+   <a href="servicios.html" class="activo">Servicios</a>
+   <a href="agendar.html">Agendar</a>
+   <a href="citas.php">Citas</a>
+   <a href="contacto.html">Contacto</a>
+ </nav>
+
+
+ <main>
+   <section class="tarjeta">
+     <h2>Catálogo de Servicios</h2>
+     <p>Marca las casillas para armar tu combo. Si tu paquete supera los <strong>$250.00</strong> obtienes un <strong>10% de descuento</strong> automático.</p>
+
+
+     <div class="grid-servicios">
+       <label class="card-servicio">
+         <input type="checkbox" class="chk-servicio" data-nombre="Corte Clásico / Fade" data-precio="150">
+         <div>
+           <h3>Corte Clásico / Fade</h3>
+           <p>Incluye lavado y peinado con cera.</p>
+           <span class="precio-tag">$150.00</span>
+         </div>
+       </label>
+
+
+       <label class="card-servicio">
+         <input type="checkbox" class="chk-servicio" data-nombre="Arreglo de Barba" data-precio="120">
+         <div>
+           <h3>Arreglo de Barba</h3>
+           <p>Toalla caliente, navaja y bálsamo hidratante.</p>
+           <span class="precio-tag">$120.00</span>
+         </div>
+       </label>
+
+
+       <label class="card-servicio">
+         <input type="checkbox" class="chk-servicio" data-nombre="Mascarilla Negra Facial" data-precio="90">
+         <div>
+           <h3>Mascarilla Negra Facial</h3>
+           <p>Limpieza profunda y exfoliación de poros.</p>
+           <span class="precio-tag">$90.00</span>
+         </div>
+       </label>
+
+
+       <label class="card-servicio">
+         <input type="checkbox" class="chk-servicio" data-nombre="Diseño de Cejas" data-precio="50">
+         <div>
+           <h3>Diseño de Cejas</h3>
+           <p>Perfilado limpio con navaja y tijera.</p>
+           <span class="precio-tag">$50.00</span>
+         </div>
+       </label>
+     </div>
+
+
+     <div class="resumen-cotizador">
+       <p>Subtotal: $<span id="cot-subtotal">0.00</span></p>
+       <p>Descuento (10%): $<span id="cot-descuento">0.00</span></p>
+       <h3>Total estimado: $<span id="cot-total">0.00</span></h3>
+       <div class="botones-form">
+         <button type="button" id="btn-guardar-paquete" class="btn-primario">Continuar a Agendar Cita</button>
+         <button type="button" id="btn-limpiar-cotizador" class="btn-secundario">Limpiar Selección</button>
+       </div>
+       <p id="msg-cotizador" class="alerta-error"></p>
+     </div>
+   </section>
+ </main>
+
+
+ <footer>
+   <p>Barbería Pro Max en 4K · CBTIS 94</p>
+ </footer>
+</body>

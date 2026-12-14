@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Contacto | Barbería Pro Max en 4K</title>
+ <link rel="stylesheet" href="css/estilo.css">
+ <script src="js/script.js" defer></script>
+</head>
+<body>
+ <header>
+   <h1>Barbería Pro Max en 4K</h1>
+   <p>Ubícanos y resuelve tus dudas</p>
+ </header>
+
+
+ <nav class="menu">
+   <a href="index.html">Inicio</a>
+   <a href="servicios.html">Servicios</a>
+   <a href="agendar.html">Agendar</a>
+   <a href="citas.php">Citas</a>
+   <a href="contacto.html" class="activo">Contacto</a>
+ </nav>
+
+
+ <main class="grid-dos">
+   <section class="tarjeta">
+     <h2>Información de la Sucursal</h2>
+     <p><strong>Dirección:</strong> Av. Lázaro Cárdenas #404, Col. Centro, Pátzcuaro, Mich.</p>
+     <p><strong>Horario:</strong> Lunes a Sábado de 10:00 AM a 8:00 PM.</p>
+     <p><strong>Teléfono:</strong> (434) 555-0199</p>
+     <p><strong>Instagram:</strong> @barberiapromax4k</p>
+   </section>
+
+
+   <section class="tarjeta">
+     <h2>Envíanos un mensaje</h2>
+     <form id="form-contacto" class="formulario">
+       <label for="contacto-nombre">Tu nombre:</label>
+       <input type="text" id="contacto-nombre" required>
+
+
+       <label for="contacto-mensaje">Mensaje o duda:</label>
+       <textarea id="contacto-mensaje" rows="4" required></textarea>
+
+
+       <button type="submit" class="btn-primario">Enviar Mensaje</button>
+       <p id="respuesta-contacto" class="alerta-exito"></p>
+     </form>
+   </section>
+ </main>
+
+
+ <footer>
+   <p>Barbería Pro Max en 4K · CBTIS 94</p>
+ </footer>
+</body>
+</html>
